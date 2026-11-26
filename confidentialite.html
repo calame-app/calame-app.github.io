@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Règles de confidentialité — Calame</title>
+  <link rel="icon" href="img/calame-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="img/calame-logo.svg" alt="" width="56" height="56">
+      <span class="name">Calame</span>
+    </a>
+    <nav>
+      <a href="index.html">Présentation</a>
+      <a href="confidentialite.html" aria-current="page">Confidentialité</a>
+      <a href="conditions.html">Conditions d'utilisation</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Règles de confidentialité</h1>
+    <p class="updated">Dernière mise à jour : 26 novembre 2026</p>
+
+    <p>Calame est un logiciel d'écriture gratuit publié par Jonathan (JohnCKN). Ces règles expliquent quelles données l'application utilise, où elles vont et comment les supprimer. En résumé : <strong>l'éditeur de Calame ne reçoit, ne stocke et ne vend aucune de tes données.</strong></p>
+
+    <h2>1. Ce qui reste sur ton appareil</h2>
+    <p>Tes projets (textes, encyclopédie, notes, chronologie, statistiques d'écriture), tes réglages et le nom que tu indiques sont enregistrés sur ton appareil. Calame fonctionne entièrement sans connexion.</p>
+
+    <h2>2. Synchronisation (facultative)</h2>
+    <p>Tu choisis toi-même si et comment tes projets sont synchronisés entre tes appareils :</p>
+    <ul>
+      <li><strong>Par un serveur Calame</strong> : tes projets sont envoyés au serveur dont tu indiques l'adresse. Ce serveur est installé et géré par toi ou par la personne qui te l'a ouvert ; l'éditeur de Calame n'y a pas accès.</li>
+      <li><strong>Par un dossier</strong> de ton ordinateur (synchronisé par le logiciel de ton choix) : Calame y écrit tes projets, sans autre échange.</li>
+      <li><strong>Par Google Drive, OneDrive ou Dropbox</strong>, en te connectant à ton propre compte (voir ci-dessous).</li>
+    </ul>
+    <p>Dans les deux derniers cas, tu peux <strong>chiffrer</strong> tes projets avec un mot de passe (AES-256) : le service de stockage ne peut alors pas les lire.</p>
+
+    <h2>3. Google Drive, OneDrive et Dropbox</h2>
+    <p>Quand tu connectes Calame à l'un de ces services, Calame demande seulement les autorisations nécessaires pour lire et écrire <strong>ses propres fichiers</strong> :</p>
+    <ul>
+      <li><strong>Google Drive</strong> : autorisation <code>drive.file</code>, limitée aux fichiers et dossiers créés par Calame (dossier « Calame »). Calame ne voit pas les autres fichiers de ton Drive.</li>
+      <li><strong>OneDrive</strong> : dossier de l'application (« Applications › Calame ») et nom du compte.</li>
+      <li><strong>Dropbox</strong> : dossier de l'application (« Applications › Calame ») et nom du compte.</li>
+    </ul>
+    <p>Ces données servent <strong>uniquement</strong> à synchroniser tes projets entre tes appareils. Elles circulent directement entre ton appareil et le service ; elles ne passent par aucun serveur de l'éditeur de Calame. Les jetons de connexion sont gardés sur ton appareil. L'adresse de ton compte n'est utilisée que pour l'afficher dans les réglages.</p>
+    <p class="note">L'utilisation et le transfert par Calame d'informations reçues des API Google respectent les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles relatives aux données utilisateur des services d'API Google</a> (Google API Services User Data Policy), y compris les exigences d'utilisation limitée (Limited Use). Ces données ne sont ni vendues, ni utilisées pour de la publicité, ni transmises à des tiers, ni lues par un humain, ni utilisées pour entraîner des modèles d'intelligence artificielle.</p>
+
+    <h2>4. Autres échanges réseau</h2>
+    <ul>
+      <li><strong>Définitions de la malle aux mots</strong> : le mot dont tu demandes la définition est envoyé au Wiktionnaire (Wikimédia).</li>
+      <li><strong>Mises à jour</strong> : sans serveur, Calame consulte la liste des versions publiées sur GitHub ; seule l'adresse de ton appareil est visible de GitHub, comme pour toute page web.</li>
+      <li><strong>Correcteur LanguageTool</strong>, <strong>tablette Supernote</strong>, <strong>partage avec un correcteur</strong>, <strong>rapports de plantage</strong> et <strong>journal de synchronisation</strong> : uniquement avec un serveur Calame, et seulement vers ce serveur.</li>
+    </ul>
+    <p>Calame ne contient ni publicité, ni mesure d'audience, ni outil de suivi.</p>
+
+    <h2>5. Supprimer tes données</h2>
+    <ul>
+      <li>Sur ton appareil : supprime tes projets dans Calame, ou désinstalle l'application.</li>
+      <li>Dans ton cloud : Réglages › Synchronisation › Arrêter la synchronisation, puis supprime le dossier « Calame ».</li>
+      <li>Retirer l'accès de Calame : <a href="https://myaccount.google.com/permissions">compte Google</a>, <a href="https://account.live.com/consent/Manage">compte Microsoft</a> ou <a href="https://www.dropbox.com/account/connected_apps">compte Dropbox</a>.</li>
+    </ul>
+
+    <h2>6. Modifications et contact</h2>
+    <p>Si ces règles changent, la nouvelle version est publiée sur cette page avec sa date.</p>
+  </main>
+  <footer>
+    <span>Calame</span>
+    <span><a href="index.html">Présentation</a> · <a href="confidentialite.html">Confidentialité</a> · <a href="conditions.html">Conditions d'utilisation</a></span>
+    <a class="lang" href="en/privacy.html" hreflang="en">English</a>
+  </footer>
+</body>
+</html>
