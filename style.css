@@ -58,6 +58,20 @@ header nav { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; font-s
 header nav a { text-decoration: none; color: var(--ink-soft); padding: 6px 12px; border-radius: 999px; }
 header nav a:hover { color: var(--accent); background: var(--accent-soft); }
 header nav a[aria-current] { color: var(--accent); background: var(--accent-soft); font-weight: 600; }
+header .donate {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+}
+header .donate:hover { filter: brightness(1.08); }
 
 /* Titres et textes */
 h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; }
@@ -299,7 +313,8 @@ footer .lang { margin-left: auto; }
 }
 @media (max-width: 600px) {
   header { flex-wrap: wrap; }
-  header nav { margin-left: -12px; width: calc(100% + 12px); }
+  header nav { margin-left: -12px; width: calc(100% + 12px); order: 3; }
+  header .donate { margin-left: auto; padding: 7px 14px; font-size: 14px; }
   body { font-size: 16px; }
   .hero { padding-top: 28px; }
   .shot::before { height: 18px; background-size: auto; }
