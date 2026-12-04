@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Calame server — your own sync</title>
+  <meta name="description" content="Calame, writing software for novelists: story, encyclopedia, timeline and notes in one place, offline on Windows, Linux and Android, synced through your own server or without one.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Calame">
+  <meta property="og:title" content="The Calame server — your own sync">
+  <meta property="og:description" content="Calame, writing software for novelists: story, encyclopedia, timeline and notes in one place, offline on Windows, Linux and Android, synced through your own server or without one.">
+  <meta property="og:url" content="https://calame-app.github.io/en/server.html">
+  <meta property="og:image" content="https://calame-app.github.io/img/apercu-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://calame-app.github.io/en/server.html">
+  <link rel="alternate" hreflang="fr" href="https://calame-app.github.io/serveur.html">
+  <link rel="apple-touch-icon" href="../img/calame-logo-512.png">
+  <link rel="icon" href="../img/calame-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="../en/index.html">
+      <img src="../img/calame-logo.svg" alt="" width="56" height="56">
+      <span class="name">Calame</span>
+    </a>
+    <nav>
+      <a href="../en/index.html">About</a>
+      <a href="../en/server.html" aria-current="page">Server</a>
+      <a href="../en/privacy.html">Privacy</a>
+      <a href="../en/terms.html">Terms of use</a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap hero">
+      <p class="eyebrow">Sync server</p>
+      <h1>Your manuscript, on your machine</h1>
+      <p class="lead">The Calame server keeps your projects, syncs them between your devices and is managed from a web browser. It runs at your place, in Docker, with its own database. It has no editor: you always write in the app.</p>
+      <div class="cta">
+        <a class="btn primary" href="#install">Coming soon</a>
+        <a class="btn" href="../en/index.html">Back to Calame</a>
+      </div>
+      <p class="platforms"><span>Docker</span><span>Built-in PostgreSQL</span><span>ZimaOS coming soon</span></p>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What the server does</h2>
+          <p>The administrator sees accounts, devices and statistics. Never the content of the texts.</p>
+        </div>
+        <div class="cards">
+          <div class="card"><span class="emoji">🔄</span><h3>Sync</h3><p>Each device writes locally; changes merge without loss when the connection comes back. A chapter changed on both sides? Calame lets you choose.</p></div>
+          <div class="card"><span class="emoji">👥</span><h3>Several accounts</h3><p>You, your family, your editor: everyone gets an account and private projects. Sign-ups are closed by default.</p></div>
+          <div class="card"><span class="emoji">🤝</span><h3>Sharing and review</h3><p>Shared chapters, editors' remarks, contacts and words sent to each other all go through your server.</p></div>
+          <div class="card"><span class="emoji">🔐</span><h3>Security</h3><p>Two-factor authentication with QR code and backup codes, mandatory for everyone if you decide so. Password attempts are limited.</p></div>
+          <div class="card"><span class="emoji">💾</span><h3>Backups</h3><p>Automatic nightly backups, version history for every chapter and snapshots of the whole book.</p></div>
+          <div class="card"><span class="emoji">📈</span><h3>Monitoring</h3><p>Requests, errors, successful or refused sign-ins, connected devices: all visible from the admin pages.</p></div>
+          <div class="card"><span class="emoji">🧩</span><h3>Integrations</h3><p>Your LanguageTool checker, your Supernote tablet: the administrator turns them on, everyone sets them up in the app.</p></div>
+          <div class="card"><span class="emoji">📚</span><h3>Research files</h3><p>PDFs and images from your research are kept on the server, with a maximum size and a per-account quota you choose.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt" id="install">
+      <div class="wrap">
+        <div class="row">
+          <div class="row-text">
+            <p class="eyebrow">Installation</p>
+            <h2>A few minutes, once</h2>
+            <ol class="steps">
+              <li><h3>One file and a password</h3><p>Calame's <code>docker-compose.yml</code> and a <code>.env</code> file with the database password.</p></li>
+              <li><h3>One command</h3><p><code>docker compose up -d</code> starts the server and its PostgreSQL database.</p></li>
+              <li><h3>An HTTPS address</h3><p>Behind your reverse proxy (Nginx Proxy Manager, Caddy, Traefik…), with WebSockets enabled.</p></li>
+              <li><h3>Your admin account</h3><p>Created the first time you open the server's page. Then just type the address in the app.</p></li>
+            </ol>
+            <p class="note-center" style="text-align:left">The full guide and the Docker image will be published when Calame is released. A ZimaOS app is planned too.</p>
+          </div>
+          <div>
+<pre><code><span class="c"># docker-compose.yml (excerpt)</span>
+services:
+  calame-db:
+    image: postgres:17-alpine
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+
+  calame-server:
+    image: calame-server
+    environment:
+      BACKUP_TIME: "03:00"
+    volumes:
+      - ./data/backups:/backups
+      - ./data/files:/files
+    ports:
+      - "3000:3000"</code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap split">
+        <div class="panel">
+          <h2>No server?</h2>
+          <p>Calame works perfectly well without one: everything stays on the device, and you can sync through OneDrive, Google Drive, Dropbox or a plain folder, with optional encryption. You can attach your work to a server later.</p>
+        </div>
+        <div class="panel warm">
+          <h2>What the server doesn't do</h2>
+          <p>It sends nothing to the publisher of Calame, never shows your texts in the admin pages and has no ads or analytics. What's on your server stays on your server.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>Calame</span>
+    <span><a href="../en/index.html">About</a> · <a href="../en/server.html">Server</a> · <a href="../en/privacy.html">Privacy</a> · <a href="../en/terms.html">Terms of use</a> · <a href="https://ko-fi.com/johnckn">Support Calame</a></span>
+    <a class="lang" href="../serveur.html" hreflang="fr">Français</a>
+  </footer>
+</body>
+</html>

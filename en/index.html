@@ -4,6 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Calame — writing software for novelists</title>
+  <meta name="description" content="Calame, writing software for novelists: story, encyclopedia, timeline and notes in one place, offline on Windows, Linux and Android, synced through your own server or without one.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Calame">
+  <meta property="og:title" content="Calame — writing software for novelists">
+  <meta property="og:description" content="Calame, writing software for novelists: story, encyclopedia, timeline and notes in one place, offline on Windows, Linux and Android, synced through your own server or without one.">
+  <meta property="og:url" content="https://calame-app.github.io/en/">
+  <meta property="og:image" content="https://calame-app.github.io/img/apercu-en.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" hreflang="en" href="https://calame-app.github.io/en/">
+  <link rel="alternate" hreflang="fr" href="https://calame-app.github.io/">
+  <link rel="apple-touch-icon" href="../img/calame-logo-512.png">
   <link rel="icon" href="../img/calame-logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -15,30 +29,196 @@
     </a>
     <nav>
       <a href="../en/index.html" aria-current="page">About</a>
+      <a href="../en/server.html">Server</a>
       <a href="../en/privacy.html">Privacy</a>
       <a href="../en/terms.html">Terms of use</a>
     </nav>
   </header>
   <main>
-    <h1>Write a novel, lose nothing</h1>
-    <p class="lead">Calame is writing software for novelists, on Windows and Android. Your texts stay on your device and you can write even when offline.</p>
+    <section class="wrap hero">
+      <p class="eyebrow">Writing software for novelists</p>
+      <h1>Write a novel, lose nothing</h1>
+      <p class="lead">Your story, your characters, your timeline and your notes in one place. Calame saves everything on your device: you can write without a connection, and sync through your own server… or with no server at all.</p>
+      <div class="cta">
+        <a class="btn primary" href="#download">Coming soon</a>
+        <a class="btn" href="#features">Discover Calame</a>
+      </div>
+      <p class="platforms"><span>Windows</span><span>Linux</span><span>Android</span><span>English and Français</span></p>
+      <figure class="shot hero-shot"><img src="../img/captures/en/tableau-de-bord.webp" alt="A project's dashboard: cover, summary, goals and writing statistics" width="1400" height="875"></figure>
+    </section>
 
-    <div class="features">
-      <div class="feature"><h3>Story</h3><p>Parts and chapters, a distraction-free editor, smart typography, chapter statuses and a card outline.</p></div>
-      <div class="feature"><h3>Encyclopedia</h3><p>Characters, places, objects… with the chapters they appear in, their relationships and world maps.</p></div>
-      <div class="feature"><h3>Timeline and notes</h3><p>Events dated with your own calendar, notes sorted in folders and tags.</p></div>
-      <div class="feature"><h3>Analysis</h3><p>Repetitions, long sentences, adverbs, synonyms, goals and writing statistics.</p></div>
-      <div class="feature"><h3>Exports</h3><p>Word, LibreOffice, PDF, EPUB and Markdown, in novel, paperback or manuscript layout.</p></div>
-      <div class="feature"><h3>Sync</h3><p>Through your own Calame server, or without a server through OneDrive, Google Drive or Dropbox, with optional encryption.</p></div>
-    </div>
+    <section class="band">
+      <div class="wrap pillars">
+        <div class="pillar"><div class="icon">✈</div><h3>Offline first</h3><p>On the train, in the countryside, on a plane: everything is saved on the device and goes to the server as soon as it can be reached.</p></div>
+        <div class="pillar"><div class="icon">⌂</div><h3>Your texts at home</h3><p>The sync server runs at your place, in Docker. Nobody else reads your manuscript.</p></div>
+        <div class="pillar"><div class="icon">☁</div><h3>Or no server</h3><p>Everything stays on the device, with optional sync through OneDrive, Google Drive, Dropbox or a folder, encrypted if you like.</p></div>
+        <div class="pillar"><div class="icon">⇄</div><h3>Computer and phone</h3><p>Start a chapter on your computer, carry on with it on Android, right where you left off.</p></div>
+      </div>
+    </section>
 
-    <h2>Your texts belong to you</h2>
-    <p>Calame has no ads, no analytics and no central server: the publisher of Calame never receives your texts. If you sync through Google Drive, OneDrive or Dropbox, Calame only accesses its own folder in your account, never the rest of your files.</p>
-    <p>Details are in the <a href="../en/privacy.html">privacy policy</a> and the <a href="../en/terms.html">terms of use</a>.</p>
+    <section class="band alt" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>The whole book in one place</h2>
+          <p>Chapters, scenes, characters, places, dates and ideas: everything is linked, and nothing gets lost.</p>
+        </div>
+
+        <div class="row">
+          <div class="row-text">
+            <h2>Write</h2>
+            <ul>
+              <li><strong>Parts, chapters and scenes</strong>, prologue and epilogue, drag and drop</li>
+              <li>A clean editor with <strong>smart typography</strong> (curly quotes, em dashes), in English or French</li>
+              <li>Focus mode, typewriter mode, <strong>dark theme</strong> and colour themes</li>
+              <li><strong>Dictation</strong> and read-aloud</li>
+              <li>Version history for every chapter, snapshots of the whole book</li>
+            </ul>
+          </div>
+          <figure class="shot"><img src="../img/captures/en/theme-sombre.webp" alt="The editor in dark theme, with the chapter tree on the left" width="1400" height="875" loading="lazy"></figure>
+        </div>
+
+        <div class="row flip">
+          <div class="row-text">
+            <h2>Build your world</h2>
+            <ul>
+              <li><strong>Encyclopedia</strong>: characters, places, objects, groups… and your own entry types</li>
+              <li>Each entry knows <strong>which chapters</strong> it appears in</li>
+              <li>Presence table, <strong>relationship</strong> diagram, <strong>world maps</strong> with pins</li>
+              <li>Calame spots names that don't have an entry yet, without ever creating one on its own</li>
+            </ul>
+          </div>
+          <figure class="shot"><img src="../img/captures/en/encyclopedie.webp" alt="The encyclopedia: a character's entry and the chapters they appear in" width="1400" height="875" loading="lazy"></figure>
+        </div>
+
+        <div class="row">
+          <div class="row-text">
+            <h2>Shape your story</h2>
+            <ul>
+              <li><strong>Card outline</strong>: chapters or scenes, with synopsis, status and coloured labels</li>
+              <li>Statuses: Idea, Draft, To review, To correct, Done</li>
+              <li>A “Scenes to place” area for scenes waiting for their chapter</li>
+              <li><strong>My ideas</strong>: a notebook of story ideas that become a project in one click</li>
+            </ul>
+          </div>
+          <figure class="shot"><img src="../img/captures/en/plan.webp" alt="The card outline: chapters with their synopsis and status" width="1400" height="875" loading="lazy"></figure>
+        </div>
+
+        <div class="row flip">
+          <div class="row-text">
+            <h2>Keep track of story time</h2>
+            <ul>
+              <li><strong>Timeline</strong> with a real or invented calendar (eras, month names)</li>
+              <li>Coloured threads, chronological or narrative order</li>
+              <li>Events linked to chapters, entries and notes</li>
+              <li><strong>Notes</strong> in folders and tags, and a per-project <strong>Research</strong> library (PDFs, images, links)</li>
+            </ul>
+          </div>
+          <figure class="shot"><img src="../img/captures/en/chronologie.webp" alt="The story timeline, with dated events linked to chapters" width="1400" height="875" loading="lazy"></figure>
+        </div>
+
+        <div class="row">
+          <div class="row-text">
+            <h2>Revise and improve</h2>
+            <ul>
+              <li><strong>Analysis</strong> panel: nearby repetitions, frequent words, long sentences, adverbs</li>
+              <li><strong>Synonyms</strong> on right-click and reference sites (Merriam-Webster, Thesaurus.com, RhymeZone…)</li>
+              <li><strong>LanguageTool</strong> checker connected to your own server</li>
+              <li><strong>Optional AI assistant</strong>, with your local AI (Ollama, LM Studio…): inconsistencies from one chapter to the next, questions about the manuscript. Off by default, allowed project by project</li>
+            </ul>
+          </div>
+          <figure class="shot"><img src="../img/captures/en/analyse.webp" alt="The Analysis panel highlights repetitions in the chapter" width="1400" height="875" loading="lazy"></figure>
+        </div>
+
+        <div class="row flip">
+          <div class="row-text">
+            <h2>Share with an editor</h2>
+            <ul>
+              <li>You choose <strong>which chapters</strong> to share, and with whom: editor or reader</li>
+              <li>Your editor <strong>suggests and comments</strong> but never changes your text: you decide</li>
+              <li>Their opinion on each chapter and how far they have read</li>
+              <li>A <strong>word chest</strong> to send each other words to fit into the story</li>
+            </ul>
+          </div>
+          <figure class="shot"><img src="../img/captures/en/relecture.webp" alt="Review: an editor's suggestions and comments next to the text" width="1400" height="875" loading="lazy"></figure>
+        </div>
+
+        <div class="section-head" style="margin-top: 24px">
+          <h2>And on your phone</h2>
+          <p>The Android app has it all: projects, chapters, encyclopedia, notes and timeline. It reopens the last chapter where you left off, even if you wrote it on your computer, and offers widgets to jot down an idea in a hurry.</p>
+        </div>
+        <figure class="shot bare wide-shot"><img src="../img/captures/en/telephone.webp" alt="Calame on an Android phone: the chapter list, an open chapter and the display settings" width="1400" height="941" loading="lazy"></figure>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>And also</h2>
+        </div>
+        <div class="cards">
+          <div class="card"><span class="emoji">📊</span><h3>Dashboard</h3><p>Goals, words per day, activity calendar, text statistics, modules arranged the way you like.</p></div>
+          <div class="card"><span class="emoji">📤</span><h3>Exports</h3><p>Word, LibreOffice, PDF, EPUB and Markdown, in novel, paperback or manuscript layout.</p></div>
+          <div class="card"><span class="emoji">📥</span><h3>Imports</h3><p>Your chapters from Word, LibreOffice, RTF, HTML, EPUB or Markdown.</p></div>
+          <div class="card"><span class="emoji">💾</span><h3>Backups</h3><p>Automatic zip backups on your computer and in the cloud, a 30-day bin, conflicts resolved chapter by chapter.</p></div>
+          <div class="card"><span class="emoji">📖</span><h3>Reading mode</h3><p>The whole book in one go or page by page, in paperback, novel or A4 format.</p></div>
+          <div class="card"><span class="emoji">🎁</span><h3>Word chest</h3><p>The words you'd like to use, with their definition, and a word of the day.</p></div>
+          <div class="card"><span class="emoji">✍️</span><h3>Supernote</h3><p>Send handwritten notes from a Supernote tablet to a project's notes.</p></div>
+          <div class="card"><span class="emoji">🗓️</span><h3>Year in review</h3><p>Your writing year in one picture: words, writing days, longest chapter.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band alt">
+      <div class="wrap">
+        <div class="promise">
+          <div class="seal"><img src="../img/calame-logo.svg" alt=""></div>
+          <div>
+            <h2>Your texts belong to you</h2>
+            <p>Calame has no ads, no analytics and no central server: the publisher of Calame never receives your texts. If you sync through Google Drive, OneDrive or Dropbox, Calame only accesses its own folder in your account, never the rest of your files. The AI assistant stays off until you connect it to the AI of your choice.</p>
+            <p>Details are in the <a href="../en/privacy.html">privacy policy</a> and the <a href="../en/terms.html">terms of use</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="download">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Download</p>
+          <h2>Coming soon</h2>
+          <p>Calame hasn't been officially released yet. Downloads will appear here.</p>
+        </div>
+        <div class="downloads">
+          <div class="download"><h3>Windows</h3><ul><li>Microsoft Store (Calame Nova) <span class="soon">Coming soon</span></li><li>Windows 10 and 11 installer <span class="soon">Coming soon</span></li></ul></div>
+          <div class="download"><h3>Linux</h3><ul><li>AppImage <span class="soon">Coming soon</span></li><li>.deb and .rpm packages <span class="soon">Coming soon</span></li></ul></div>
+          <div class="download"><h3>Android</h3><ul><li>Google Play <span class="soon">Coming soon</span></li><li>F-Droid <span class="soon">Coming soon</span></li></ul></div>
+          <div class="download"><h3>Server</h3><ul><li>Docker <span class="soon">Coming soon</span></li><li>ZimaOS <span class="soon">Coming soon</span></li></ul></div>
+        </div>
+        <p class="note-center">iPhone, iPad and Mac: later.</p>
+      </div>
+    </section>
+
+    <section class="band alt">
+      <div class="wrap split">
+        <div class="panel">
+          <p class="eyebrow">Server</p>
+          <h2>Your own sync</h2>
+          <p>The Calame server installs with one Docker command, on your NAS or your machine. It keeps your data, syncs it between your devices and offers an admin page. It never reads your texts.</p>
+          <a class="btn" href="../en/server.html">Discover the server</a>
+        </div>
+        <div class="panel warm">
+          <p class="eyebrow">Support</p>
+          <h2>Calame Supporter</h2>
+          <p>Everything you need to write stays free. If you like Calame, you can support its development: as a thank-you, a starred-quill badge next to your name and some cosmetic extras (themes, fonts, writing ambiences, covers).</p>
+          <a class="btn primary" href="https://ko-fi.com/johnckn">Support on Ko-fi</a>
+        </div>
+      </div>
+    </section>
   </main>
   <footer>
     <span>Calame</span>
-    <span><a href="../en/index.html">About</a> · <a href="../en/privacy.html">Privacy</a> · <a href="../en/terms.html">Terms of use</a></span>
+    <span><a href="../en/index.html">About</a> · <a href="../en/server.html">Server</a> · <a href="../en/privacy.html">Privacy</a> · <a href="../en/terms.html">Terms of use</a> · <a href="https://ko-fi.com/johnckn">Support Calame</a></span>
     <a class="lang" href="../index.html" hreflang="fr">Français</a>
   </footer>
 </body>
