@@ -167,6 +167,7 @@ h3 { font-size: 19px; }
   margin: 0 0 72px;
 }
 .row:last-child { margin-bottom: 0; }
+.row > * { min-width: 0; } /* empêche un bloc de code large d'élargir la grille */
 .row.flip { grid-template-columns: 7fr 5fr; }
 .row.flip .row-text { order: 2; }
 .row h2 { margin-top: 0; }
@@ -318,4 +319,5 @@ footer .lang { margin-left: auto; }
   body { font-size: 16px; }
   .hero { padding-top: 28px; }
   .shot::before { height: 18px; background-size: auto; }
+  pre { font-size: 12.5px; padding: 14px 16px; }
 }
